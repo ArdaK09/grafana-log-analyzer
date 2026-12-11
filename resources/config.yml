@@ -15,4 +15,4 @@ host:
 Database: myDatabase
 Collection: traces
 # MongoDB URI
-URI: mongodb://mongo:27017/
+URI: mongodb://...
